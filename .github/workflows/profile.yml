@@ -33,14 +33,6 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/snake.svg
-            profile/snake-dark.svg?palette=github-dark
-
       - name: Streak card
         run: |
           mkdir -p profile
