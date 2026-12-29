@@ -1,21 +1,43 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:06B6D4&height=120&section=header" width="100%" alt="" />
 
 <img src="https://i.pinimg.com/736x/02/8d/32/028d3231ee44a0d1b9221c8966a4483f.jpg" alt="Profile banner" width="500" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+V01dOfimm0rtal1ty;Full+Stack+Developer" alt="Hi there, I'm V01dOfimm0rtal1ty, Full Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+V01dOfimm0rtal1ty;Full+Stack+Developer" alt="Hi there, I'm V01dOfimm0rtal1ty, Full Stack Developer" />
 
 </div>
 
-<h2 align="center">👨‍💻 About Me</h2>
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&color=06B6D4&center=true&vCenter=true&repeat=false&width=500&lines=About+Me" alt="About Me" />
+</p>
 
 <p align="center">
   I'm a <b>Full Stack Developer</b> who enjoys building things from concept to reality,<br />
   with clean interfaces on the front and solid logic on the back.
 </p>
 
-<h2 align="center">🛠️ Technology Stack</h2>
+<p align="center">
+  ⚡ Working with <b>React</b>, <b>Laravel</b> &amp; <b>Go</b>
+</p>
+
+```ts
+const developer: V01dOfimm0rtal1ty = {
+  name: "V01dOfimm0rtal1ty",
+  role: "Full Stack Developer",
+  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+  backend: ["Laravel", "Go", "Python"],
+  data: ["MySQL", "Redis"],
+  motto: "Always building.",
+};
+```
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&color=06B6D4&center=true&vCenter=true&repeat=false&width=500&lines=Technology+Stack" alt="Technology Stack" />
+</p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" title="TypeScript" />
@@ -36,12 +58,18 @@
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="42" alt="Redis" title="Redis" />
   <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="42" alt="Nginx" title="Nginx" />
+  <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="42" alt="Linux" title="Linux" />
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" title="Git" />
 </p>
 
-<h2 align="center">📊 GitHub Stats</h2>
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&color=06B6D4&center=true&vCenter=true&repeat=false&width=500&lines=GitHub+Stats" alt="GitHub Stats" />
+</p>
 
 <p align="center">
   <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
@@ -52,11 +80,12 @@
   <img src="./profile/streak.svg" alt="GitHub streak" />
 </p>
 
-<h2 align="center">🐍 Contributions</h2>
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img src="./profile/snake.svg" width="100%" alt="Snake eating my contribution graph" />
-</picture>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&color=06B6D4&center=true&vCenter=true&repeat=false&width=600&lines=Building.+Improving." alt="Building. Improving." />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:06B6D4&height=120&section=footer" width="100%" alt="" />
+<p align="center">
+  <i>Thanks for visiting!</i>
+</p>
