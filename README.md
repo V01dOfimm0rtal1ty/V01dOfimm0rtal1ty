@@ -1,7 +1,12 @@
 <div align="center">
 
-
-<img src="https://i.pinimg.com/736x/02/8d/32/028d3231ee44a0d1b9221c8966a4483f.jpg" alt="Profile banner" width="500" />
+<p align="center">
+  <img
+    src="https://wsrv.nl/?url=i.pinimg.com/736x/02/8d/32/028d3231ee44a0d1b9221c8966a4483f.jpg"
+    height="250"
+    alt="Profile banner"
+  />
+</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+V01dOfimm0rtal1ty;Full+Stack+Developer" alt="Hi there, I'm V01dOfimm0rtal1ty, Full Stack Developer" />
 
