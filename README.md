@@ -23,10 +23,6 @@
   with clean interfaces on the front and solid logic on the back.
 </p>
 
-<p align="center">
-  ⚡ Working with <b>React</b>, <b>Laravel</b> &amp; <b>Go</b>
-</p>
-
 ```ts
 const developer: V01dOfimm0rtal1ty = {
   name: "V01dOfimm0rtal1ty",
